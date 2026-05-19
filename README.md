@@ -18,14 +18,17 @@ Insights:
 Product:
 
 Top-selling products include Phones ($1.13M), Chairs ($1.02M), Copiers ($1.01M), Bookcases ($0.99M), and Storage ($0.74M). Among all products, Copiers generated the highest profit at $169,798.12, followed by Phones at $139,241.07 and Bookcases at $112,459.68. In contrast, Tables recorded a loss of $48,068.93.
- <img width="886" height="716" alt="image" src="https://github.com/user-attachments/assets/369de6fb-da08-4b36-b3db-72176ac61088" />
+
+ <img width="886" height="716" alt="image" src="https://github.com/user-attachments/assets/8302b2f0-9a42-4da0-b36e-29be9b24fe01" />
+
  
 Customer Segment:
 
 The Consumer segment accounted for the largest share of sales at 51.29%, followed by the corporate segment at 30.08%. The Home Office segment contributed the least, representing 18.63% of total sales.
 Regarding product categories, all categories performed well, with Technology leading at $3.14M in sales, followed by Furniture at $2.76M.
-<img width="766" height="458" alt="image" src="https://github.com/user-attachments/assets/7f962721-7ad9-4950-9e86-13f68747bfe0" />
-<img width="623" height="445" alt="image" src="https://github.com/user-attachments/assets/16eab752-f256-43d8-9b8b-8c660520ce64" />
+<img width="801" height="458" alt="image" src="https://github.com/user-attachments/assets/8c1da9e6-a3bc-4b7e-bea6-fdd5b7f9a850" />
+<img width="623" height="445" alt="image" src="https://github.com/user-attachments/assets/84580fab-9395-4ba0-b443-fc3c0d4f86e5" />
+
 
 
 Sales Reps profitability: 
@@ -35,7 +38,7 @@ A middle tier including Anthony Jacobs, Alejandro Bali, Shirley Daniels, Deborah
 At the lower end, Guillietta Dortch, Brenda, Melissa, and Nicole Hansen underperform relative to expectations, with Brenda, Melissa, and Nicole in particular recording below average sales. In addition, Ruben, Silvane, and Larry had no sales records during the period under review, indicating inactivity or lack of recorded contribution.
 Overall, the results highlight strong dependence on a small number of high performers, creating both stability in current profitability and risk if top contributors’ performance changes.
 Priorities include retaining top performers, strengthening coaching and support for mid-tier staff, and assessing whether underperformance or inactivity stems from skills, opportunity access, or territory structure.
-<img width="874" height="466" alt="image" src="https://github.com/user-attachments/assets/2f1f571b-fa63-4404-8dff-93881177d640" />
+<img width="874" height="466" alt="image" src="https://github.com/user-attachments/assets/461a96bb-e89c-4a3e-aea7-8f900bd55a62" />
 
 Region:
 
@@ -44,7 +47,7 @@ Overall, the results highlight strong regional performance in Central, North, an
 
 Sales/Profit:
 
- <img width="623" height="818" alt="image" src="https://github.com/user-attachments/assets/96d16280-0b5a-4dec-9b88-1dfb4ac03ab1" />
+<img width="623" height="818" alt="image" src="https://github.com/user-attachments/assets/451271e8-4ea8-420b-9c9b-4f032d55d59f" />
 
 •	Sales increased consistently from 1.5 million to 2.8 million, showing strong market growth.
 
@@ -73,7 +76,8 @@ o	or reduced profit margins.
 
 Dashboard:
 
-<img width="1051" height="791" alt="image" src="https://github.com/user-attachments/assets/4a55d1e9-5663-4359-a41f-4bef2a26b17e" />
+<img width="1051" height="791" alt="image" src="https://github.com/user-attachments/assets/a51017a5-f0e6-49de-aef3-79ccee91551a" />
+
 
 Overall Summary of the Conclusion:
 
