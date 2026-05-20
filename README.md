@@ -13,6 +13,11 @@ Data Source and Tools:
 
 The analysis was performed using Power BI with a declassified and authorized dataset approved for research use. Access to the dataset was restricted to protect sensitive business information from public disclosure.
 
+Data Model:
+
+<img width="1271" height="645" alt="image" src="https://github.com/user-attachments/assets/5a6599c5-951a-4478-8844-0a2a5a9b8c9b" />
+
+
 Insights: 
 
 Product:
